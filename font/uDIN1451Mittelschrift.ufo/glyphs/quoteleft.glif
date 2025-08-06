@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="quoteleft" format="2">
+  <advance width="400"/>
+  <unicode hex="2018"/>
+  <outline>
+    <contour>
+      <point x="102" y="1095" type="line"/>
+      <point x="102" y="1305" type="line"/>
+      <point x="304" y="1456" type="line"/>
+      <point x="304" y="1095" type="line"/>
+    </contour>
+  </outline>
+</glyph>

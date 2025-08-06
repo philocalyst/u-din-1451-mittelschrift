@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ugrave" format="2">
+  <advance width="1290"/>
+  <unicode hex="00D9"/>
+  <outline>
+    <contour>
+      <point x="129" y="492" type="qcurve" smooth="yes"/>
+      <point x="129" y="1456" type="line"/>
+      <point x="350" y="1456" type="line"/>
+      <point x="350" y="517" type="line" smooth="yes"/>
+      <point x="350" y="366"/>
+      <point x="521" y="207"/>
+      <point x="773" y="207"/>
+      <point x="944" y="366"/>
+      <point x="944" y="517" type="qcurve" smooth="yes"/>
+      <point x="944" y="1456" type="line"/>
+      <point x="1165" y="1456" type="line"/>
+      <point x="1165" y="492" type="line" smooth="yes"/>
+      <point x="1165" y="264"/>
+      <point x="863" y="-13"/>
+      <point x="647" y="-13" type="qcurve" smooth="yes"/>
+      <point x="430" y="-13"/>
+      <point x="129" y="264"/>
+    </contour>
+    <contour>
+      <point x="695" y="1553" type="line"/>
+      <point x="413" y="1852" type="line"/>
+      <point x="680" y="1852" type="line"/>
+      <point x="862" y="1553" type="line"/>
+    </contour>
+  </outline>
+</glyph>
